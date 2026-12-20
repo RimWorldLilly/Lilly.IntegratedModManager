@@ -3,21 +3,61 @@
   <name>Lilly - Integrated Mod Manager</name>
   <author>Lilly</author>
   <packageId>Lilly.IntegratedModManager</packageId>
-  <supportedVersions>
-    <li>1.7</li>
-  </supportedVersions>
+  <url>https://github.com/RimWorldLilly/Lilly.IntegratedModManager</url>
+  <supportedVersions><li>1.7</li></supportedVersions>
   <modDependencies>
-    <li>
-      <packageId>brrainz.harmony</packageId>
-      <displayName>Harmony</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
-    </li>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li>
   </modDependencies>
-  <loadAfter>
-    <li>brrainz.harmony</li>
-  </loadAfter>
-  <description>Replaces the vanilla Mods entry screen with a category-, tag-, folder-, preset-, and search-based mod manager. Organize installed mods into four categories and custom tags, place mods in category- or tag-specific folders, search by mod name, PackageId, or author, save and load named configuration presets, select multiple mods, toggle activation, and apply changes using RimWorld's mod configuration.
+  <loadAfter><li>brrainz.harmony</li></loadAfter>
+  <description>[한국어]
+바닐라 RimWorld 모드 설정 화면을 네 가지 카테고리, 사용자 태그, 폴더, 프리셋 및 검색 기능을 갖춘 통합 모드 관리 화면으로 대체합니다. 설치된 모드를 분류하고 여러 모드를 한 번에 선택·정렬·활성화할 수 있습니다.
 
-바닐라 모드 화면을 카테고리·태그·폴더·프리셋 기반 모드 관리 화면으로 대체합니다. 설치된 모드를 네 카테고리와 사용자 태그로 분류하고, 카테고리 또는 태그별 폴더로 정리할 수 있습니다. 모드 이름, PackageId, 제작자로 검색하고 구성 프리셋을 저장·불러오기·삭제할 수 있습니다. 여러 모드 선택, 태그 일괄 추가·제거, 개별·카테고리·태그별 활성화 관리와 적용을 지원합니다. 불러온 프리셋은 편집 중인 구성에 반영되며, ‘적용’을 누른 뒤 게임 모드 설정에 저장됩니다. Core와 DLC는 필수 모드로 보호합니다.</description>
-  <modVersion>0.5.21</modVersion>
+[분류와 폴더]
+• 네 가지 기본 카테고리: 선행(Pre), 핵심(Core), 일반(Normal), 후순위(After-load).
+• 모드를 카테고리별로 이동하고, 카테고리 안에 폴더를 만들거나 이름 변경·이동·접기·삭제할 수 있습니다.
+• 사용자 태그를 여러 모드에 지정하고 태그별 폴더로 정리할 수 있습니다. 태그에 포함된 모드를 한 번에 활성화/비활성화하거나 선택 모드에 태그를 일괄 추가·제거할 수 있습니다.
+• 새로 발견된 모드는 기본적으로 일반(Normal) 카테고리에 배치됩니다.
+
+[검색과 다중 선택]
+• 현재 카테고리 또는 태그 범위 안에서 모드 이름, PackageId, 제작자로 검색합니다.
+• Ctrl 클릭, Shift 클릭, Ctrl+A로 여러 모드를 선택할 수 있습니다. 선택한 모드를 카테고리 사이에서 한 번에 이동할 수 있습니다.
+• 현재 폴더 안에서 다중 선택된 모드 그룹의 드래그 순서를 바꿀 수 있습니다.
+• 의존성에 맞춘 정렬은 RimWorld의 현재 로드 순서를 따릅니다.
+
+[프리셋과 적용]
+• 카테고리, 폴더, 태그, 모드 활성화 상태를 포함한 이름 지정 프리셋을 저장·불러오기·삭제합니다.
+• 프리셋 불러오기는 현재 편집 초안을 교체할 뿐, 즉시 실제 활성 모드 구성을 바꾸지 않습니다. 적용 버튼을 눌러 바닐라 모드 구성에 반영하고, 취소하면 아직 적용하지 않은 변경을 버립니다.
+• 과거 프리셋에 존재하지 않는 설치 모드는 기본 카테고리에 유지합니다.
+• 카테고리/활성화 등 편집 중인 모드 구성은 적용 후 저장되며, 게임 재시작 후 적용됩니다. 태그 정의·태그 폴더·태그 할당은 즉시 저장되므로 적용 전 변경을 취소해도 유지됩니다.
+
+[보호 및 제한]
+• Core와 공식 DLC는 필수 항목으로 보호되어 이동하거나 비활성화할 수 없습니다.
+• 모드 구독/설치/삭제를 관리하는 Workshop 구독 관리 기능은 제공하지 않습니다. 설치된 모드의 분류와 활성화 구성을 관리하는 도구입니다.
+• Harmony가 필요하며 RimWorld 1.7을 대상으로 합니다.
+
+[English]
+Replaces the vanilla RimWorld 1.7 Mods page with an integrated manager for categories, user tags, folders, presets, multi-selection, and search.
+
+[Organization]
+• Four categories: Pre, Core, Normal, and After-load.
+• Move mods between categories and create, rename, move, collapse, or delete category folders.
+• Assign user-defined tags to multiple mods and organize tagged mods in tag-specific folders. Toggle all eligible mods in a tag and add/remove tags from selected mods.
+• Newly discovered mods are placed in Normal by default.
+
+[Search and selection]
+• Search within the current category or tag by mod name, PackageId, or author.
+• Supports Ctrl-click, Shift-click, and Ctrl+A multi-selection, category moves, and drag-reordering of selected groups within the current folder.
+• Dependency-aware sorting follows RimWorld's active load order.
+
+[Presets and applying changes]
+• Save, load, and delete named presets containing categories, folders, tags, and activation choices.
+• Loading a preset replaces the current edit draft; it does not change the active configuration until Apply is selected. Cancel discards unapplied mod-configuration changes.
+• Installed mods absent from an older preset are retained in a default category.
+• Category and activation changes are saved when applied and take effect after restarting the game. Tag definitions, tag folders, and tag assignments are saved immediately and remain even if unapplied manager changes are cancelled.
+
+[Protection and limits]
+Core and official DLC are protected from moving or disabling. The mod manages installed-mod organization and activation; it does not manage Workshop subscriptions, installations, or unsubscriptions. Harmony is required.
+
+More details &amp; source code: https://github.com/RimWorldLilly/Lilly.IntegratedModManager#readme</description>
+  <modVersion IgnoreIfNoMatchingField="True">0.5.22</modVersion>
 </ModMetaData>
