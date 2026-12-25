@@ -58,6 +58,16 @@ Replaces the vanilla RimWorld 1.7 Mods page with an integrated manager for categ
 [Protection and limits]
 Core and official DLC are protected from moving or disabling. The mod manages installed-mod organization and activation; it does not manage Workshop subscriptions, installations, or unsubscriptions. Harmony is required.
 
+[저작권 및 라이선스]
+저작권자: Copyright (C) 2026 Lilly
+라이선스: GNU General Public License v3.0 only (GPL-3.0-only)
+라이선스 전문: https://github.com/RimWorldLilly/Lilly.IntegratedModManager/blob/main/LICENSE
+
+[Copyright &amp; License]
+Copyright holder: Copyright (C) 2026 Lilly
+License: GNU General Public License v3.0 only (GPL-3.0-only)
+Full license text: https://github.com/RimWorldLilly/Lilly.IntegratedModManager/blob/main/LICENSE
+
 More details &amp; source code: https://github.com/RimWorldLilly/Lilly.IntegratedModManager#readme</description>
-  <modVersion IgnoreIfNoMatchingField="True">0.5.22</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">0.5.23</modVersion>
 </ModMetaData>
